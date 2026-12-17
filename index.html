@@ -229,6 +229,20 @@
     flex-wrap: wrap;
     gap: 12px;
   }
+  .skill-group {
+    margin-bottom: 22px;
+  }
+  .skill-group:last-child {
+    margin-bottom: 0;
+  }
+  .skill-group h4 {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-faint);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+  }
   .skill-tag {
     padding: 9px 18px;
     border-radius: 100px;
@@ -301,6 +315,7 @@
       <div class="avatar" id="avatarBox"><img src="avatar.jpg" alt="邱帅的头像"></div>
       <div class="profile-info">
         <h1>邱帅</h1>
+        <p class="tagline">大数据管理与应用专业 · 专注数据分析与后台运营</p>
         <div class="meta-grid">
           <div class="meta-item">
             <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s7-5.1 7-11a7 7 0 1 0-14 0c0 5.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
@@ -337,22 +352,24 @@
     <div class="card">
       <div class="card-top">
         <h3>重庆移通学院</h3>
-        <span class="sub">大数据管理与应用 · 本科</span>
+        <span class="sub">大数据管理与应用 · 本科 · 全日制</span>
         <span class="time">2022.09 - 2024.06</span>
       </div>
       <ul>
-        <li>GPA：3.7 / 4.0</li>
+        <li>GPA 3.7 / 4.0，专业成绩名列前茅，具备扎实的数据分析理论基础</li>
         <li>主修课程：数据挖掘、数据分析、数据清洗、大数据分析、商科教育</li>
+        <li>系统掌握从数据采集、清洗到建模分析、可视化呈现的完整链路，并能将数据洞察与商业场景相结合</li>
       </ul>
     </div>
     <div class="card">
       <div class="card-top">
         <h3>重庆城市管理职业学院</h3>
-        <span class="sub">软件技术 · 专科</span>
+        <span class="sub">软件技术 · 专科 · 全日制</span>
         <span class="time">2019.09 - 2022.06</span>
       </div>
       <ul>
         <li>主修课程：软件开发、C语言、JAVA、MYSQL</li>
+        <li>打下扎实的编程与数据库基础，具备良好的工程思维和代码实现能力</li>
       </ul>
     </div>
   </section>
@@ -371,9 +388,9 @@
         <span class="time">2022.10 - 2024.06</span>
       </div>
       <ul>
-        <li>管理维护 300 名学生的档案和记录，确保数据及时更新，并完成 50 次档案审核</li>
-        <li>协助辅导员组织 10 次学习技巧分享交流会，共 200 余名学生参与</li>
-        <li>协办 5 次心理健康讲座，出席率高达 95%</li>
+        <li>独立管理维护 300 名学生的档案与记录，建立规范的数据更新机制，确保信息及时、准确，累计完成 50 次档案审核</li>
+        <li>协助辅导员策划并组织 10 次学习技巧分享交流会，惠及 200 余名学生，有效营造了良好的学习氛围</li>
+        <li>协办 5 次心理健康讲座，全程负责活动统筹与现场协调，学生出席率高达 95%</li>
       </ul>
     </div>
   </section>
@@ -392,8 +409,9 @@
         <span class="time">2025.03 - 2027.11</span>
       </div>
       <ul>
-        <li>为酒店提供实时房源分布情况，实行合理的房源分配和优惠房源吸流</li>
-        <li>在高峰期及时提供合理的计划与决策，保障酒店运营稳定</li>
+        <li>负责酒店线上房源数据的实时监测与分流，动态掌握房源分布情况，保障房源信息准确、及时更新</li>
+        <li>制定合理的房源分配策略，并通过优惠房源引流，有效提升线上渠道的曝光与转化</li>
+        <li>在节假日等客流高峰期，及时输出数据支撑的运营计划与决策建议，保障酒店运营平稳有序</li>
       </ul>
     </div>
     <div class="card">
@@ -403,9 +421,9 @@
         <span class="time">2024.04 - 2024.07</span>
       </div>
       <ul>
-        <li>为医院提供国家版本分组器，确保系统完全一致、无差异</li>
-        <li>为医院梳理、排查可能出现的违法违规情况，并定期出具相关报告</li>
-        <li>在医院与医保局的过渡阶段，负责与医保局对接并出具数据报告</li>
+        <li>参与医院医保系统的版本迭代，提供国家版本分组器，确保系统与国家标准完全一致、零差异</li>
+        <li>协助医院梳理业务流程，排查可能存在违法违规风险的操作环节，并定期出具专业分析报告</li>
+        <li>在医院与医保局的政策过渡阶段，负责与医保局对接沟通，按时出具数据报告，保障系统平稳切换</li>
       </ul>
     </div>
     <div class="card">
@@ -415,8 +433,8 @@
         <span class="time">2022.09 - 2022.11</span>
       </div>
       <ul>
-        <li>参与公司会员管理、用户分析等相关工作</li>
-        <li>定期整理后台数据消息，帮助公司分析用户需求与用户意向</li>
+        <li>参与会员管理与用户分析相关工作，深入理解用户行为与消费偏好</li>
+        <li>定期整理并清洗后台业务数据，输出清晰的数据结论，辅助团队洞察用户需求与消费意向，为运营决策提供数据支撑</li>
       </ul>
     </div>
   </section>
@@ -429,13 +447,29 @@
       <div class="line"></div>
     </div>
     <div class="card">
-      <div class="skills">
-        <span class="skill-tag">Office</span>
-        <span class="skill-tag">Ps</span>
-        <span class="skill-tag">Ai</span>
-        <span class="skill-tag">Canva</span>
-        <span class="skill-tag">Excel</span>
-        <span class="skill-tag">Word</span>
+      <div class="skill-group">
+        <h4>数据分析与办公</h4>
+        <div class="skills">
+          <span class="skill-tag">Excel</span>
+          <span class="skill-tag">Word</span>
+          <span class="skill-tag">Office</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h4>设计与创意</h4>
+        <div class="skills">
+          <span class="skill-tag">Ps</span>
+          <span class="skill-tag">Ai</span>
+          <span class="skill-tag">Canva</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h4>编程与数据库</h4>
+        <div class="skills">
+          <span class="skill-tag">JAVA</span>
+          <span class="skill-tag">C语言</span>
+          <span class="skill-tag">MySQL</span>
+        </div>
       </div>
     </div>
   </section>
@@ -484,6 +518,7 @@
         </div>
         <div>
           <h4>2022 年度优秀学生称号</h4>
+          <div class="time">2022</div>
         </div>
       </div>
     </div>
@@ -494,6 +529,7 @@
         </div>
         <div>
           <h4>2024 年度优秀毕业生称号</h4>
+          <div class="time">2024</div>
         </div>
       </div>
     </div>
